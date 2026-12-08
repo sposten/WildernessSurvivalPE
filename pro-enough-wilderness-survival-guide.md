@@ -710,7 +710,7 @@ Assume all natural water may carry germs: protozoa (like *Giardia* and *Cryptosp
 | **Purifier** (filter rated for viruses, or UV pen) | Per manufacturer | Yes | Yes | Yes | UV needs clear water and batteries |
 | **Chlorine or iodine** tablets/drops | Per label; usually **30 minutes** wait, longer in cold or cloudy water | *Giardia* yes; ***Cryptosporidium* no** | Yes | Yes | Iodine isn't recommended for pregnant people or those with thyroid problems |
 | **Chlorine dioxide** tablets/drops | Per label; contact times up to **several hours** for *Cryptosporidium* | *Giardia* yes; *Crypto* partly, with long wait | Yes | Yes | Pairing with a filter covers the gaps |
-| **Household bleach** (unscented, 6% or 8.25%) | 6%: **8 drops per gallon** (2 per liter); 8.25%: **6 drops per gallon**; double for cloudy or cold water; wait **30 minutes** | Partly | Yes | Yes | An emergency option at home or camp; check the bottle's concentration |
+| **Household bleach** (plain, unscented, 5%–9%) | **8 drops per gallon** (2 per liter) for 5%–9% (CDC; EPA lists 6 drops for 8.25%); double for cloudy or cold water; wait **30 minutes** | *Giardia* low–moderate; ***Cryptosporidium* no** | Yes | Yes | No scented, color-safe or splashless bleach; check the label |
 | **SODIS** (solar) | Clear plastic bottle (2 L or less) in full sun **6 hours**, or **2 days** if mostly cloudy | Partly | Yes | Yes | Needs clear water; a last resort when you have nothing else |
 
 Practical notes:
@@ -1388,7 +1388,7 @@ Print this page and tape it inside a closet door or tuck it in your pack lid. Se
 | **3 blasts** | Whistle distress signal; answer with 3 |
 | **1 min / 3 min** | Boil water 1 minute; 3 minutes above 6,500 ft (§17) |
 | **30 min** | Typical chemical treatment wait (longer if cold; follow the label) |
-| **8 / 6 drops** | Unscented bleach per gallon: 6% / 8.25%; double if cloudy; wait 30 min |
+| **8 drops** | Unscented 5%–9% bleach per gallon (CDC; 6 drops for 8.25% per EPA); double if cloudy or cold; wait 30 min |
 | **30 min** | Stay sheltered after the last thunder (§29) |
 | **6 inches** | Fast-moving water that can knock down an adult (§30) |
 | **1-10-1** | Cold water: 1 min cold shock, ~10 min of movement, ~1 hr to unconsciousness (§33) |
