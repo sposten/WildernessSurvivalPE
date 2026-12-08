@@ -247,43 +247,48 @@ def fig05_ground_signals() -> str:
 
 # ---------------------------------------------------------------- Figure 6
 def fig06_scenario_map() -> str:
+    # Loop walked counterclockwise (creek, climb, ridge, then down the west side heading
+    # south), so the logging road forks to the RIGHT (west), outside the loop, and ends
+    # well short of the creek. Ankle and night spot sit partway back up the road.
     w, h = 760, 420
     b = []
     b.append(box(10, 10, 740, 400, "#f7fbf4", BORDER))
     # contour-ish ridge lines
-    for i, r in enumerate((60, 100, 140)):
-        b.append(f'<ellipse cx="560" cy="140" rx="{r+40}" ry="{r-10}" fill="none" stroke="#bfae8a" stroke-width="1.2"/>')
-    b.append(t(560, 145, "Ridge", 12, BROWN, italic=True))
-    # creek
-    b.append(f'<path d="M 30 360 C 180 330 260 380 380 340 S 600 300 730 330" fill="none" stroke="{BLUE}" stroke-width="3"/>')
-    b.append(t(700, 352, "creek", 12, BLUE, italic=True))
+    for r in (60, 100, 140):
+        b.append(f'<ellipse cx="460" cy="190" rx="{r+40}" ry="{r-20}" fill="none" stroke="#bfae8a" stroke-width="1.2"/>')
+    b.append(t(460, 195, "Ridge", 12, BROWN, italic=True))
+    # creek: down the west side, then along the south
+    b.append(f'<path d="M 30 130 C 70 210 55 280 95 350 S 400 398 740 378" fill="none" stroke="{BLUE}" stroke-width="3"/>')
+    b.append(t(700, 400, "creek", 12, BLUE, italic=True))
     # loop trail (solid)
-    b.append(f'<path d="M 90 300 L 170 210 L 300 120 L 430 70 L 600 70 L 690 160 L 640 260 L 500 300 L 300 320 L 90 300" fill="none" stroke="{INK}" stroke-width="3"/>')
+    b.append(f'<path d="M 120 330 L 330 345 L 540 330 L 690 270 L 700 170 L 610 80 L 440 60 L 300 90 L 232 150 L 225 200 L 215 255 L 185 305 L 120 330" fill="none" stroke="{INK}" stroke-width="3"/>')
     # trailhead
-    b.append(f'<rect x="70" y="290" width="22" height="22" fill="{GREEN}"/>')
-    b.append(t(80, 335, "Trailhead (car)", 12, GREEN, weight="700"))
+    b.append(f'<rect x="109" y="319" width="22" height="22" fill="{GREEN}"/>')
+    b.append(t(215, 362, "Trailhead (car)", 12, GREEN, weight="700"))
     # junction
-    jx, jy = 640, 260
+    jx, jy = 225, 200
     b.append(f'<circle cx="{jx}" cy="{jy}" r="8" fill="{AMBER}" stroke="{INK}" stroke-width="1.5"/>')
-    b.append(t(jx + 14, jy - 10, "Unsigned junction", 12, AMBER, "start", "700"))
-    b.append(t(jx + 14, jy + 6, "4:40 p.m.", 12, MUTED, "start"))
-    # wrong turn (dashed red) heading down to creek
-    b.append(f'<path d="M {jx} {jy} C 610 300 560 320 520 345 L 470 365" fill="none" stroke="{RED}" stroke-width="3" stroke-dasharray="8,5"/>')
-    b.append(t(560, 395, "Old logging road (wrong turn)", 12, RED, weight="700"))
-    # injury and camp
-    b.append(f'<path d="M 462 357 l 10 10 m 0 -10 l -10 10" stroke="{RED}" stroke-width="3"/>')
-    b.append(t(420, 392, "Ankle, 5:25 p.m.", 12, RED, "end"))
-    b.append(f'<polygon points="440,368 452,348 464,368" fill="{AMBER}" stroke="{INK}" stroke-width="1.5"/>')
-    b.append(t(372, 300, "Night spot", 12, INK, "end", "700"))
-    b.append(arrow(375, 305, 438, 355, "ink", 1.2))
-    # direction arrow
-    b.append(arrow(300, 140, 360, 105, "ink", 1.5))
-    b.append(t(250, 150, "loop direction", 11, MUTED))
+    b.append(t(jx + 14, jy - 4, "Unsigned junction", 12, AMBER, "start", "700"))
+    b.append(t(jx + 14, jy + 12, "4:40 p.m.", 12, MUTED, "start"))
+    # wrong turn (dashed red): forks right (west), heads downhill, dead-ends above the creek
+    b.append(f'<path d="M {jx} {jy} C 195 215 160 235 125 255" fill="none" stroke="{RED}" stroke-width="3" stroke-dasharray="8,5"/>')
+    b.append(f'<path d="M 119 249 l 12 12 m 0 -12 l -12 12" stroke="{RED}" stroke-width="1.5"/>')
+    b.append(t(138, 282, "Old logging road", 12, RED, "middle", "700"))
+    b.append(t(138, 297, "(wrong turn, dead end)", 11, RED, "middle"))
+    # injury and camp, partway back up the road
+    b.append(f'<path d="M 166 222 l 12 12 m 0 -12 l -12 12" stroke="{RED}" stroke-width="3"/>')
+    b.append(t(160, 216, "Ankle, 5:25 p.m.", 12, RED, "end"))
+    b.append(f'<polygon points="181,207 191,190 201,207" fill="{AMBER}" stroke="{INK}" stroke-width="1.5"/>')
+    b.append(t(150, 160, "Night spot", 12, INK, "end", "700"))
+    b.append(arrow(152, 164, 184, 192, "ink", 1.2))
+    # direction arrow (counterclockwise: east along the creek first)
+    b.append(arrow(360, 368, 440, 362, "ink", 1.5))
+    b.append(t(400, 385, "loop direction", 11, MUTED))
     # north arrow
-    b.append(arrow(60, 110, 60, 50, "ink", 2))
-    b.append(t(60, 42, "N", 14, INK, weight="700"))
-    b.append(t(60, 130, "not to scale", 10, MUTED))
-    b.append(t(560, 40, "Searchers' hasty route: the loop itself", 12, MUTED, italic=True))
+    b.append(arrow(715, 110, 715, 50, "ink", 2))
+    b.append(t(715, 42, "N", 14, INK, weight="700"))
+    b.append(t(715, 130, "not to scale", 10, MUTED))
+    b.append(t(470, 40, "Searchers' hasty route: the loop itself", 12, MUTED, italic=True))
     return wrap(w, h, b)
 
 
