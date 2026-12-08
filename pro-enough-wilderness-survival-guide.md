@@ -173,7 +173,7 @@ The test the list answers is simple: **Could you handle an emergency, and could 
 | 9 | **Extra water** | Hydration | More than you think, plus a way to treat more |
 | 10 | **Extra clothes** | Insulation for a night out | Warm layer, hat, gloves, rain shell, beyond what you'd wear while moving |
 
-Add a **whistle** (it lives on your pack strap and weighs nothing) and, for remote trips, a **personal locator beacon or satellite messenger** (§20). The 9th edition's navigation system explicitly includes those devices as options.
+Add a **whistle** (it lives on your pack strap and weighs nothing) and, for remote trips, a **personal locator beacon or satellite messenger** (§20). Modern editions of *Freedom of the Hills* (including the 10th edition, published in 2024) explicitly cover those devices alongside navigation and communication.
 
 #### Honest opinions about the gear
 
