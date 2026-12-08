@@ -598,7 +598,7 @@ Honest expectations: a proper debris hut takes a **couple of hours** of steady w
 In deep snow, snow itself is a fantastic insulator, and experienced winter travelers build snow trenches, snow caves and quinzhees (piled, hollowed mounds). They also take serious skill and carry real risks:
 
 - **Collapse:** wet or thin roofs can fall in. Practice with trained people before relying on one.
-- **Suffocation and carbon monoxide:** blocked vent holes, and especially any stove or flame inside, can build up dangerous carbon monoxide. Many winter courses teach never to run a stove inside a snow shelter at all; at minimum, keep a vent open and clear.
+- **Suffocation and carbon monoxide:** punch a ventilation hole through the roof or upper wall and keep a ski pole or stick in it to clear snow—even breathing alone can deplete air in a sealed snow shelter. Never run a stove or flame inside a snow shelter; carbon monoxide is odorless and kills quickly.
 - **Getting wet:** digging makes you sweat and soaks your clothes. Dress down while digging and keep dry layers for afterward.
 - **Avalanche terrain:** never build on or below avalanche slopes.
 
@@ -1115,7 +1115,7 @@ Cold-weather survival is §11 and §12 turned up to maximum: insulation, wind pr
 - **Water:** melt snow rather than eating it. When melting snow in a pot, start with a little liquid water in the bottom so the pot doesn't scorch. Treat melted snow like any other wild water. Keep bottles upside down in your pack (ice forms at the top first) or inside your jacket, and keep any wet hollow-fiber filter warm—freezing ruins it invisibly (§17).
 - **Frostbite:** watch for numb, white or waxy skin on fingers, toes, nose and cheeks. **Don't rub it** (rubbing damages tissue) and don't rewarm it if there's a chance it will refreeze before you reach help; refreezing causes more damage. The Pro Enough Guide to First Aid covers rewarming.
 - **Sun and snow blindness:** snow reflects a lot of UV. Wear sunglasses or goggles, even on cloudy days.
-- **Carbon monoxide:** never run a stove inside a closed tent or snow shelter. CO is odorless and can kill quickly. Cook in the open or in a well-ventilated vestibule, following the stove maker's instructions.
+- **Carbon monoxide:** never run a camp stove, heater or lantern inside a tent, tent vestibule or snow shelter. Even an unzipped vestibule is a confined space that traps odorless CO and poses a fire hazard. Cook outdoors in the open air, away from shelter walls and openings.
 - **Avalanches:** if you travel on or below snowy slopes steeper than about 30 degrees, you're in avalanche terrain. Check your regional avalanche forecast (avalanche.org links U.S. forecast centers), carry beacon, shovel and probe, travel with partners who know how to use them, and take an avalanche course before you go.
 
 #### Snow shelters, briefly
@@ -1420,7 +1420,7 @@ Print this page and tape it inside a closet door or tuck it in your pack lid. Se
 | Use the "universal edibility test" | Don't eat what you can't identify with certainty |
 | Run from a bear or cougar | Stand, stay calm, back away |
 | Shelter under a lone tree in lightning | Get low, spread out, get indoors when you can |
-| Run a stove in a tent or snow cave | Cook in the open or a ventilated vestibule |
+| Run a stove in a tent, vestibule or snow cave | Cook outdoors in the open air |
 
 ---
 
