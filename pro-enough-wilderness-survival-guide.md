@@ -716,6 +716,7 @@ Assume all natural water may carry germs: protozoa (like *Giardia* and *Cryptosp
 Practical notes:
 
 - **Clear the water first.** Let silty water settle, then pour off the top, or strain it through a cloth. All methods work better on clearer water.
+- **Don't let hollow-fiber filters freeze.** Freezing expands trapped water and invisibly ruptures the microscopic fibers in popular squeeze and gravity filters, letting pathogens pass straight through. Keep a wet filter in an inside pocket or sleeping bag in cold weather, and replace it if it ever freezes.
 - **Cold water slows chemicals.** Follow the label's longer time for cold water.
 - **Combine methods** when in doubt: a filter plus chemicals, or a filter plus boiling.
 - **When in a true emergency with no treatment,** the risk of drinking untreated water usually comes days later as stomach illness; the risk of severe dehydration can be more immediate. Drink from the clearest, fastest-flowing source you can find, and get treatment later if you fall ill. Treat when you can.
@@ -1111,7 +1112,7 @@ Cold-weather survival is §11 and §12 turned up to maximum: insulation, wind pr
 
 - **Dress for the stopped temperature,** not the moving temperature. Carry a big insulated jacket that goes over everything.
 - **Protect extremities:** a warm hat, a neck gaiter, mittens (warmer than gloves) plus a liner, and a spare pair of dry socks.
-- **Water:** melt snow rather than eating it. When melting snow in a pot, start with a little liquid water in the bottom so the pot doesn't scorch. Treat melted snow like any other wild water. Keep bottles upside down in your pack (ice forms at the top first) or inside your jacket.
+- **Water:** melt snow rather than eating it. When melting snow in a pot, start with a little liquid water in the bottom so the pot doesn't scorch. Treat melted snow like any other wild water. Keep bottles upside down in your pack (ice forms at the top first) or inside your jacket, and keep any wet hollow-fiber filter warm—freezing ruins it invisibly (§17).
 - **Frostbite:** watch for numb, white or waxy skin on fingers, toes, nose and cheeks. **Don't rub it** (rubbing damages tissue) and don't rewarm it if there's a chance it will refreeze before you reach help; refreezing causes more damage. The Pro Enough Guide to First Aid covers rewarming.
 - **Sun and snow blindness:** snow reflects a lot of UV. Wear sunglasses or goggles, even on cloudy days.
 - **Carbon monoxide:** never run a stove inside a closed tent or snow shelter. CO is odorless and can kill quickly. Cook in the open or in a well-ventilated vestibule, following the stove maker's instructions.
