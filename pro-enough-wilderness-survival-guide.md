@@ -701,7 +701,7 @@ Early signs: thirst, dark urine, headache, fatigue, dizziness and irritability. 
 
 #### Treating water: the verified numbers
 
-Assume all natural water may carry germs: protozoa (like *Giardia* and *Cryptosporidium*), bacteria and sometimes viruses. Here's what works, based on CDC guidance:
+Assume all natural water may carry germs: protozoa (like *Giardia* and *Cryptosporidium*), bacteria and sometimes viruses. Here's what works, based on guidance from the Centers for Disease Control and Prevention (CDC):
 
 | Method | How | Gets protozoa? | Bacteria? | Viruses? | Notes |
 |---|---|---|---|---|---|
@@ -1442,6 +1442,7 @@ Print this page and tape it inside a closet door or tuck it in your pack lid. Se
 
 ### C
 - **Cairn:** a small stack of rocks used to mark a route.
+- **CDC (Centers for Disease Control and Prevention):** the U.S. public health agency; source for water treatment and tick guidance.
 - **CERT (Community Emergency Response Team):** local volunteer preparedness training.
 - **Civil twilight:** the period after sunset (and before sunrise) when there's still usable light; about half an hour at mid-latitudes.
 - **Clue:** any sign of a missing person (footprint, wrapper, sound) that narrows a search.
