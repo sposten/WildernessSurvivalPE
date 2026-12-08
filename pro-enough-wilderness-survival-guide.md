@@ -758,7 +758,7 @@ Being found is the goal of every survival situation. Searchers are good at their
 
 A plastic whistle is the best sound signal you can carry. It's louder than your voice, carries much farther, costs a few dollars, works when you're exhausted or hoarse, and never runs out of batteries.
 
-- **Three blasts** (repeated at intervals) is a widely recognized distress signal. Responders often answer with three blasts back.
+- **Three blasts** (repeated at intervals) is a widely recognized distress signal. Responders typically answer with **two blasts** ('I hear you').
 - **Blow on a schedule:** for example, three blasts every few minutes when you think searchers might be near, and at regular times through the night.
 - **Listen after you blow.** Searchers may be calling or blowing whistles too.
 
@@ -993,7 +993,7 @@ At 6:30 a.m. it's getting light. She's stiff and cold but thinking clearly. She 
 - She blows **three whistle blasts every few minutes** and listens.
 - At 7:00 she checks her phone again. No service.
 
-At 7:05, between her blasts, she hears three faint whistle blasts from up the track. She blows back. A voice calls her name. She shouts back. At 7:10 two searchers in bright jackets come down the track.
+At 7:05, between her blasts, she hears two faint whistle blasts from up the track—the 'I hear you' answer. She blows three back. A voice calls her name. She shouts back. At 7:10 two searchers in bright jackets come down the track.
 
 #### What happens next
 
@@ -1385,7 +1385,7 @@ Print this page and tape it inside a closet door or tuck it in your pack lid. Se
 | Number | Meaning |
 |---|---|
 | **911** | U.S. emergency (112 in the EU, 999 in the UK) |
-| **3 blasts** | Whistle distress signal; answer with 3 |
+| **3 blasts / 2 blasts** | Whistle distress signal (3); standard reply 'I hear you' (2) |
 | **1 min / 3 min** | Boil water 1 minute; 3 minutes above 6,500 ft (§17) |
 | **30 min** | Typical chemical treatment wait (longer if cold; follow the label) |
 | **8 / 6 drops** | Unscented bleach per gallon: 6% / 8.25%; double if cloudy; wait 30 min |
