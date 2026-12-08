@@ -1187,7 +1187,7 @@ Wild animals cause far fewer wilderness emergencies than falls, weather and gett
 - **Carry bear spray in grizzly country** and know how to use it quickly (it's no good buried in a pack). The Interagency Grizzly Bear Committee calls it the best deterrent against a bear attack when used properly.
 - **If you see a bear:** stay calm, don't run, talk in a calm voice, pick up small children, and back away slowly, giving it room.
 - **If a bear charges:** stand your ground; many charges are bluffs. Use bear spray when it's close, as the product instructions say.
-- **If a grizzly makes contact in a defensive attack:** play dead. Lie on your stomach with hands behind your neck and pack on, legs spread. Stay still until it leaves.
+- **If a grizzly makes contact in a defensive attack:** play dead. Lie on your stomach with hands behind your neck and pack on, legs spread, and stay still until you are sure the bear has left. **If the attack persists**, switch tactics and fight back vigorously with anything you have, aiming at the face and nose.
 - **If any bear attacks you in your tent, stalks you or attacks predatorily, and with black bear attacks generally:** fight back hard, aiming at the face and nose.
 
 #### Mountain lions (cougars)
