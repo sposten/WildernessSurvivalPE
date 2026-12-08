@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img">
+<defs><marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/></marker><marker id="a-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker><marker id="a-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker><marker id="a-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/></marker><marker id="a-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker></defs>
+<rect x="0" y="0" width="760" height="380" fill="#ffffff"/>
+<rect x="0" y="300" width="760" height="80" fill="#fef3c7"/>
+<line x1="0" y1="300" x2="760" y2="300" stroke="#92400e" stroke-width="2"/>
+<path d="M 120 300 Q 380 -60 640 300 Z" fill="#d6c7a1" stroke="#92400e" stroke-width="2"/>
+<path d="M 280 300 L 380 130 L 480 300" fill="none" stroke="#92400e" stroke-width="7" stroke-linecap="round"/>
+<path d="M 300 300 L 380 160 L 460 300 Z" fill="#ffffff" stroke="#92400e" stroke-width="1.5"/>
+<rect x="300" y="266" width="160" height="34" fill="#e7d9b0" stroke="#92400e" stroke-width="1.5"/>
+<ellipse cx="380" cy="248" rx="44" ry="20" fill="#fef2f2" stroke="#0f172a" stroke-width="2"/>
+<line x1="590" y1="175" x2="470" y2="175" stroke="#0f172a" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<text x="596" y="170" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">walls: arm-length thick</text>
+<text x="596" y="188" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">more is better; it should</text>
+<text x="596" y="204" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">look far too big</text>
+<line x1="200" y1="322" x2="305" y2="286" stroke="#0f172a" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<text x="20" y="330" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">bed: thick, dry debris</text>
+<text x="20" y="347" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">(compresses a lot)</text>
+<line x1="150" y1="120" x2="350" y2="165" stroke="#0f172a" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<text x="20" y="102" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">ridgepole and ribs</text>
+<text x="20" y="118" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">sturdy, dead, already down</text>
+<line x1="150" y1="230" x2="330" y2="255" stroke="#0f172a" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<text x="20" y="214" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">inside: just big enough</text>
+<text x="20" y="230" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">for your body (less air to heat)</text>
+<text x="470" y="360" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#92400e" font-style="italic">End view. The insulation does the work, not the frame.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" role="img">
+<defs><marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/></marker><marker id="a-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker><marker id="a-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker><marker id="a-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/></marker><marker id="a-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker></defs>
+<rect x="0" y="0" width="760" height="350" fill="#ffffff"/>
+<circle cx="170" cy="175" r="134" fill="#ffffff" stroke="#dc2626" stroke-width="10" stroke-opacity="0.85"/>
+<circle cx="170" cy="175" r="108" fill="#ffffff" stroke="#16a34a" stroke-width="10" stroke-opacity="0.85"/>
+<circle cx="170" cy="175" r="80" fill="#ffffff" stroke="#d97706" stroke-width="10" stroke-opacity="0.85"/>
+<circle cx="170" cy="175" r="52" fill="#ffffff" stroke="#2563eb" stroke-width="10" stroke-opacity="0.85"/>
+<circle cx="170" cy="175" r="38" fill="#fef2f2" stroke="#0f172a" stroke-width="2"/>
+<text x="170" y="173" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">you</text>
+<text x="170" y="190" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569">98.6 °F core</text>
+<rect x="340" y="30" width="400" height="62" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="340" y="30" width="12" height="62" rx="4" fill="#2563eb"/>
+<text x="368" y="55" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#2563eb">Base layer</text>
+<text x="490" y="55" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#0f172a">wicks sweat off skin</text>
+<text x="490" y="76" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">synthetic or wool; not cotton</text>
+<rect x="340" y="102" width="400" height="62" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<rect x="340" y="102" width="12" height="62" rx="4" fill="#d97706"/>
+<text x="368" y="127" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#d97706">Insulation</text>
+<text x="490" y="127" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#0f172a">traps still air</text>
+<text x="490" y="148" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">fleece, puffy, wool sweater</text>
+<rect x="340" y="174" width="400" height="62" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<rect x="340" y="174" width="12" height="62" rx="4" fill="#16a34a"/>
+<text x="368" y="199" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16a34a">Shell</text>
+<text x="490" y="199" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#0f172a">stops wind and rain</text>
+<text x="490" y="220" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">rain jacket and pants</text>
+<rect x="340" y="246" width="400" height="62" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="340" y="246" width="12" height="62" rx="4" fill="#dc2626"/>
+<text x="368" y="271" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#dc2626">Extras</text>
+<text x="490" y="271" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#0f172a">hat, gloves, dry socks</text>
+<text x="490" y="292" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">small items, big payoff</text>
+<text x="170" y="338" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" font-style="italic">Add and remove layers before you sweat or shiver.</text>
+</svg>

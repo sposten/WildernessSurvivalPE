@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img">
+<defs><marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/></marker><marker id="a-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker><marker id="a-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker><marker id="a-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/></marker><marker id="a-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker></defs>
+<rect x="0" y="0" width="760" height="330" fill="#ffffff"/>
+<rect x="20" y="30" width="720" height="62" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="36" y="56" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#d97706">Tinder</text>
+<text x="36" y="76" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">catches a spark or flame</text>
+<line x1="210" y1="61" x2="380" y2="61" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+<text x="400" y="56" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#0f172a">dry grass, birch bark, fatwood shavings,</text>
+<text x="400" y="74" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">pitchy pine, cotton + petroleum jelly</text>
+<rect x="20" y="102" width="720" height="62" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="36" y="128" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#d97706">Small kindling</text>
+<text x="36" y="148" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">pencil-lead thin</text>
+<line x1="210" y1="133" x2="380" y2="133" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<text x="400" y="128" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#0f172a">dead twigs that snap cleanly</text>
+<text x="400" y="146" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">(gather two big handfuls)</text>
+<rect x="20" y="174" width="720" height="62" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="36" y="200" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#92400e">Kindling</text>
+<text x="36" y="220" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">pencil to finger thick</text>
+<line x1="210" y1="205" x2="380" y2="205" stroke="#92400e" stroke-width="9" stroke-linecap="round"/>
+<text x="400" y="200" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#0f172a">standing dead, off the ground</text>
+<text x="400" y="218" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">(gather an armload)</text>
+<rect x="20" y="246" width="720" height="62" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="36" y="272" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#92400e">Fuel</text>
+<text x="36" y="292" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">thumb to wrist thick</text>
+<line x1="210" y1="277" x2="380" y2="277" stroke="#92400e" stroke-width="20" stroke-linecap="round"/>
+<text x="400" y="272" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#0f172a">split wood burns better than round</text>
+<text x="400" y="290" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">(gather more than you think)</text>
+<text x="380" y="322" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" font-style="italic">Snap test: if a stick bends instead of snapping, it is too wet to help yet.</text>
+</svg>
