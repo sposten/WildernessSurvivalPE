@@ -790,7 +790,7 @@ If aircraft may search for you (common in big, open or remote terrain), make lar
 - **Leave clues** if you must move: notes, arrows of sticks or rocks pointing your direction, a bandana tied on a branch.
 - **Don't hide.** It sounds silly, but scared people, and especially scared kids, sometimes hide from searchers or don't answer calls because they're embarrassed or afraid of strangers. Answer every call and whistle.
 
-> **Try It Yourself (20 mins):** With a friend in a large park, have them walk away until you can no longer hear your shout. Now blow three blasts on a whistle. Notice how much farther it carries. Then try a signal mirror (or a phone screen) on a sunny day to flash a spot on a distant wall, never toward a person's eyes, a driver or an aircraft except in a real emergency.
+> **Try It Yourself (20 mins):** With a friend in a large park, have them walk away until you can no longer hear your shout. Now blow **single, short** whistle blasts and notice how much farther the whistle carries. Keep the practice to single blasts: three blasts is the distress signal, and practising it in public can bring a real response. Tell anyone nearby what you're doing. Then try a signal mirror (or a phone screen) on a sunny day to flash a spot on a distant wall, never toward a person's eyes, a driver or an aircraft except in a real emergency.
 
 ---
 
